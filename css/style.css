@@ -209,6 +209,12 @@ img {
   color: var(--cor-destaque);
 }
 
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 .nav-list {
   display: flex;
   gap: 28px;
