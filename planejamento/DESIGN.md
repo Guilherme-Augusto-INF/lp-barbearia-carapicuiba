@@ -1,56 +1,42 @@
-# DESIGN.md — LP BARBEARIA CARAPICUIBA (Refonte)
+# DESIGN.md — LP BARBEARIA CARAPICUÍBA (Editorial Premium)
 
-## Referência estrutural
-- Site de referência: https://dgbarbearia.pages.dev/ (DG Barbearia, Carapicuíba).
-  - Estrutura aproveitada: header fixo com logo à esquerda, nav central, CTA WhatsApp à direita; hero com CTA e dados rápidos; seções Sobre / Serviços / Galeria / Avaliações / Onde estamos; CTA fixo de baixo; footer simples.
-  - **Não se copia:** cores, formatação, tipografia, espaçamento, visual da DG. Apenas a ordem lógica das seções e componentes.
+## Referências consultadas
+- Repositório de origem: `lp-barbearia-carapicuiba` (conteúdo, informações).
+- Template GALC Premium (`GALC-PREMIUM-WEB-ENGINE/TEMPLATES/premium`).
+- Referências do segmento: `Referencias/barbearias-beleza-estetica-spas/`.
 
-## Referência visual do Instagram (lpbarbeariacarapicuiba)
-- Destaque visual: **verde 💚** (ex: "BRzinhos estilosos? Temos! 💚").
-- Conteúdo: cortes masculinos, infantis, barba, bigode, bairro, clima de barbearia de bairro.
-- Tom: direto, popular, acolhedor, "cada corte é feito com atenção aos detalhes".
+## Direção (recriação completa — v2)
+A primeira versão (tema escuro, Syne/Manrope, cards com tilt) ficou "estranha" — principal causa: a foto de perfil do Instagram (150×150 px) era esticada para 400 px no hero, ficando borrada. Esta versão **muda tudo**:
 
-## Identidade visual
+- **Tema:** claro editorial (bone/off-white) em vez de escuro.
+- **Cores:** verde da marca mantido como acento; fundo claro, texto tinta.
+- **Tipografia:** **Fraunces** (serifada de display, itálico de destaque) + **Archivo** (corpo) — novas, diferentes de Inter/Space Mono e Syne/Manrope.
+- **Layout:** hero editorial com foto grande (alta resolução) em moldura + badge; marquee; serviços em **lista numerada** (não cards); galeria em grid assimétrico; seções com índice 01–05.
+- **Imagens:** hero usa `corte-cabelo-masculino.jpg` (800×1200); avatar 150×150 usado só em círculo de 44 px.
 
-### Paleta de cores
+## Paleta
 | Função | Cor | Uso |
 |--------|-----|-----|
-| Primária (fundo escuro) | `#0b0c0b` | Fundo geral, navegação |
-| Secundária (superfície) | `#141614` | Cards, seções alternadas |
-| Destaque (verde LP) | `#4ade80` | CTAs, destaques, texto de ênfase |
-| Destaque escuro (hover) | `#22c55e` | Hover de botões e links |
-| Texto principal | `#f1f5f1` | Títulos e corpo em fundo escuro |
-| Texto secundário | `#a7b3a8` | Legendas, subtítulos, dados |
-| Texto mudo | `#6b7a6c` | Notas, rodapés, textos pequenos |
-| Borda | `#2d332e` | Divisórias, cards, inputs |
-| Fundo claro (seção alternativa) | `#0f130f` | Seções em contraste suave |
+| Fundo (bone) | `#f4f1ea` | Fundo geral |
+| Fundo alternado | `#ece7dc` | Faixas/marquee/serviços |
+| Papel | `#ffffff` | Cards de avaliação |
+| Tinta | `#14160f` | Texto, header, CTA final, footer |
+| Tinta suave | `#3c4034` | Corpo |
+| Mudo | `#6f7264` | Notas |
+| Linha | `#ddd6c7` / `#c9c0ad` | Divisórias |
+| Verde marca | `#4ade80` | Acento (marquee, estrelas) |
+| Verde profundo | `#15803d` | Links, destaques, hover |
+| Verde tinta | `#0f5132` | Rótulos |
 
-### Tipografia
+## Tipografia
 | Função | Fonte | Uso |
 |--------|-------|-----|
-| Títulos | `'Segoe UI', system-ui, sans-serif` (negrito) | Cabeçalhos, seções |
-| Corpo | `'Segoe UI', system-ui, sans-serif` | Parágrafos, listas |
-| Números de seção | `'Courier New', monospace` | "01", "02" nos serviços (estilo referência, mas próprio) |
+| Display | `'Fraunces', serif` (500–700, itálico) | Títulos, números, destaque |
+| Corpo | `'Archivo', sans-serif` | Parágrafos, menus, botões |
 
-### Elementos visuais
-- **Fundos:** tons muito escuros de verde/preto para evocar barbearia moderna e sóbria.
-- **Bordas e arredondamentos:** bordas finas (`#2d332e`), arredondamento médio (10–14 px) em cards e botões.
-- **Sombras:** suaves, pretas com baixa opacidade.
-- **Ícones:** SVG inline (navalha, tesoura, telefone, WhatsApp, mapa, estrela, relógio).
-- **Fotografias:** cortes, barbas, ambiente da barbearia. Composições CSS com gradientes verde-escuro quando não houver imagem própria.
-- **Botões:** verde LP (`#4ade80`) com texto preto (CTA primário); borda verde com texto branco (secundário).
+## Motion (GALC Premium)
+- Hero em stagger (GSAP), reveal on scroll, marquee contínuo, botões magnéticos, scroll suave Lenis.
+- `prefers-reduced-motion` desativa animações e mostra tudo visível.
 
-### Dimensões e formatos
-- Largura máxima do conteúdo: `1100px`
-- Espaçamento seções: `80px` vertical, `20px` horizontal
-- Hero: `min-height: 85vh`
-- Galeria: imagens quadradas, `object-fit: cover`
-
-### Responsividade
-- **Smartphones:** coluna única, menu hambúrguer, hero empilhado, fontes menores.
-- **Tablets:** duas colunas para serviços e galeria.
-- **Desktops:** grade completa, hero com conteúdo ao lado ou centralizado, navegação fixa.
-
-### Identidade da marca
-- Personalidade: barbearia de bairro, acolhedora, direta, atendimento por ordem de chegada, capricho.
-- Tom de voz: concreto, comercialmente claro, sem texto genérico de IA.
+## Justificativa
+Tema claro + serifada editorial + lista de serviços + imagens corrigidas resultam numa peça de alto valor percebido, mantendo o verde da marca e atendendo ao pedido de "mudar tudo completamente".

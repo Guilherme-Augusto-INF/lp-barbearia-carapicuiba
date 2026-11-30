@@ -1,42 +1,44 @@
-# LP Barbearia Carapicuíba — Landing Page (Final Refonte)
+# LP Barbearia Carapicuíba — Editorial Premium (GALC Premium)
 
-Landing page profissional, responsiva e focada em conversão para a **LP Barbearia Carapicuíba**, desenvolvida no protocolo GALC Sites. Estrutura inspirada na DG Barbearia (referência https://dgbarbearia.pages.dev/), mas com identidade visual própria baseada no Instagram da LP (@lpbarbeariacarapicuiba): verde 💚 como cor de destaque, fundo escuro, atendimento por ordem de chegada (não é hora marcada), preço de referência R$40,00 para corte/barba, horários reais (Seg–Sex 9h–21h / Sab 9h–20h / Dom 9h–18h).
+Landing page premium (modalidade **GALC Premium**) da **LP Barbearia Carapicuíba**, recriada a partir do repositório `lp-barbearia-carapicuiba`. Esta é a **v2 — recriação completa**.
 
-## Estrutura do projeto
+## O que mudou (v2)
+- **Tema claro editorial** (bone/off-white) no lugar do tema escuro.
+- **Cores:** verde da marca mantido como acento; fundo claro + texto tinta.
+- **Fontes novas:** `Fraunces` (display serifada) + `Archivo` (corpo).
+- **Layout novo:** barra de aviso, hero editorial com foto grande, marquee, serviços em lista numerada, galeria assimétrica, seções 01–05.
+- **Imagens corrigidas:** hero usa foto 800×1200 (alta resolução); avatar 150×150 só em círculo pequeno (antes era esticado e borrado).
+- **Motion:** GSAP + ScrollTrigger, Lenis, botões magnéticos, reveal; respeita `prefers-reduced-motion`.
+
+## Estrutura
 ```
-lp_barbeariacarapicuiba/
-├── planejamento/
-│   ├── PRD.md
-│   ├── DESIGN.md
-│   ├── ESTRUTURA.md
-│   └── CONTEUDO.md
-├── assets/
-│   ├── images/
-│   │   ├── perfil-instagram.jpg        ← Foto de perfil do Instagram
-│   │   ├── corte-cabelo-masculino.jpg    ← Foto de corte masculino (Unsplash)
-│   │   ├── barba-modelagem.jpg           ← Foto de barba (Unsplash)
-│   │   ├── corte-infantil.jpg            ← Foto de corte infantil (Unsplash)
-│   │   └── ambiente-barbearia.jpg        ← Foto do ambiente da barbearia (Unsplash)
-│   └── fonts/
-└── src/
-    ├── index.html
-    ├── style.css
-    └── script.js
+lp-barbearia-premium/
+├── planejamento/        ← PRD, DESIGN, ESTRUTURA, CONTEUDO
+├── assets/images/       ← fotos (do repositório de origem)
+├── css/style.css
+├── js/main.js
+├── index.html
+├── robots.txt
+├── sitemap.xml
+└── README.md
 ```
 
-## O que foi feito
-- **Imagens reais**: Baixadas do Instagram (perfil) e Unsplash (4 fotos representativas de barbearia) e salvas em `assets/images/`
-- **Galeria**: Atualizada com `` reais em vez de placeholders
-- **Hero**: Atualizado com foto de perfil real do Instagram
-- **Responsividade**: Mantida com breakpoints em 900px e 600px
-- **Responsividade**: Mobile-first, mobile-first, mobile-first
+## Stack
+HTML5 + CSS3 + JavaScript (vanilla). GSAP + ScrollTrigger + Lenis via CDN (progressivo — funciona sem eles). Fontes Fraunces + Archivo via Google Fonts.
 
-## Pendências antes de publicar
-1. Confirmar DDD do WhatsApp (CNPJ aponta 17, mas Carapicuíba é 11)
-2. Verificar se os horários estão corretos no Google Meu Negócio
-3. Atualizar a média de estrelas e total de avaliações com dados reais do Google Meu Negócio
-4. Confirmar preços (R$40,00 corte/barba) e horários exatos com o cliente
-5. Substituir as imagens por fotos reais do Instagram (se preferir) - as atuais são representativas
+## Contato do negócio
+- Av. Dr. Eduardo Cunha de Abreu, 1455, Vila Municipal — Carapicuíba/SP · CEP 06328-330
+- WhatsApp: (17) 99626-2730
+- Instagram: @lpbarbeariacarapicuiba
+- CNPJ: 68.446.362/0001-44
 
 ## Como visualizar
-Abra `src/index.html` em qualquer navegador moderno. Não requer servidor, build ou dependências externas.
+Abra `index.html` no navegador. Para testar animações de scroll, sirva via HTTP (ex.: `npx serve .`).
+
+## Deploy
+Cloudflare Pages (build command vazio, output dir raiz `.`).
+
+## Pendências antes de publicar
+- Confirmar DDD do WhatsApp (CNPJ aponta 17; Carapicuíba é 11).
+- Confirmar preços, horários e avaliações reais do Google Meu Negócio.
+- Substituir fotos por imagens próprias do negócio, se preferir.

@@ -1,296 +1,248 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LP Barbearia Carapicuíba — Corte, Barba e Bigode em Vila Municipal</title>
-  <meta name="description" content="LP Barbearia Carapicuíba: corte, barba e bigode por ordem de chegada em Vila Municipal, Carapicuíba - SP. Atendimento de bairro com capricho. Fale pelo WhatsApp.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="LP Barbearia Carapicuíba: corte, barba e bigode por ordem de chegada em Vila Municipal, Carapicuíba - SP. Atendimento de bairro com capricho. Fale pelo WhatsApp." />
+  <meta name="theme-color" content="#f4f1ea" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LP Barbearia Carapicuíba — Corte, Barba e Bigode" />
+  <meta property="og:description" content="Barbearia de bairro em Carapicuíba. Corte, barba e bigode por ordem de chegada." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="LP Barbearia Carapicuíba" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314160f'/%3E%3Ctext x='16' y='23' font-size='14' font-family='Georgia,serif' font-weight='bold' fill='%234ade80' text-anchor='middle'%3ELP%3C/text%3E%3C/svg%3E" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-  <!-- Skip link para acessibilidade -->
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Header / Navegação fixa -->
-  <header class="header" id="header">
-    <div class="header-inner">
-      <a href="#" class="logo" aria-label="LP Barbearia — página inicial">
-        <span class="logo-mark">💈</span>
-        <span class="logo-texto">LP<span class="logo-accent">B</span>ARBEARIA</span>
+  <!-- Barra de aviso -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Atendimento por ordem de chegada</span>
+      <span class="topbar-mid">Seg–Sex 9h–21h · Sáb 9h–20h · Dom 9h–18h</span>
+      <a href="tel:+5517996262730">(17) 99626-2730</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="LP Barbearia — início">
+        <span class="brand-name">LP<span class="brand-dot">.</span>Barbearia</span>
       </a>
-
-      <nav class="nav" id="nav">
+      <nav class="nav" id="navegacao" aria-label="Navegação principal">
         <ul class="nav-list">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#galeria">Galeria</a></li>
-          <li><a href="#avaliacoes">Avaliações</a></li>
-          <li><a href="#onde-estamos">Onde estamos</a></li>
+          <li><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li><a class="nav-link" href="#galeria">Galeria</a></li>
+          <li><a class="nav-link" href="#avaliacoes">Avaliações</a></li>
+          <li><a class="nav-link" href="#onde-estamos">Onde estamos</a></li>
         </ul>
-        <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+informações+sobre+cortes+e+barba+na+LP+Barbearia+Carapicu%C3%BAba." class="btn btn-primary nav-cta" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn btn--primary nav-cta magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+informa%C3%A7%C3%B5es+sobre+cortes+e+barba+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener">Chamar no WhatsApp</a>
       </nav>
-
-      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-        <span class="menu-line"></span>
-        <span class="menu-line"></span>
-        <span class="menu-line"></span>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacao">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
       </button>
     </div>
   </header>
 
-  <main id="conteudo">
+  <main id="conteudo" tabindex="-1">
 
-    <!-- Hero -->
-    <section class="hero" id="inicio">
-      <div class="hero-inner">
-        <div class="hero-text">
-          <p class="hero-badge">Barbearia de bairro &middot; Carapicuíba</p>
-          <h1>Corte, barba e bigode com o capricho de quem entende do assunto.</h1>
-          <p class="hero-lead">Na LP Barbearia Carapicuíba você encontra atendimento de bairro, cortes masculinos e infantis, barba e bigode, perto de você, na Avenida Dr. Eduardo Cunha de Abreu, 1455.</p>
-
-          <div class="hero-facts">
-            <div class="fact">
-              <span class="fact-icon">📍</span>
-              <span class="fact-label">Avenida Dr. Eduardo Cunha de Abreu, 1455</span>
-            </div>
-            <div class="fact">
-              <span class="fact-icon">📞</span>
-              <span class="fact-label">(17) 99626-2730</span>
-            </div>
-            <div class="fact">
-              <span class="fact-icon">🕒</span>
-              <span class="fact-label">Seg–Sex 9h–21h · Sab 9h–20h · Dom 9h–18h</span>
-            </div>
+    <!-- Hero editorial -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-anim" data-hero="1"><span class="pulse-dot" aria-hidden="true"></span>Barbearia de bairro · Carapicuíba</p>
+          <h1 class="hero-title">
+            <span class="hero-line hero-anim" data-hero="2">Corte, barba</span>
+            <span class="hero-line hero-anim" data-hero="3">e bigode com</span>
+            <span class="hero-line hero-anim hero-line--accent" data-hero="4">capricho.</span>
+          </h1>
+          <p class="hero-sub hero-anim" data-hero="5">Atendimento de bairro, cortes masculinos e infantis, barba e bigode por ordem de chegada — na Avenida Dr. Eduardo Cunha de Abreu, 1455.</p>
+          <div class="hero-actions hero-anim" data-hero="6">
+            <a class="btn btn--primary btn--lg magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+informa%C3%A7%C3%B5es+sobre+cortes+e+barba+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener">
+              Falar pelo WhatsApp
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg magnetic" href="#sobre">Sobre a casa</a>
           </div>
-
-          <div class="hero-actions">
-            <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+informações+sobre+cortes+e+barba+na+LP+Barbearia+Carapicu%C3%BAba." class="btn btn-primary btn-large" target="_blank" rel="noopener">💬 Falar pelo WhatsApp</a>
-            <a href="#sobre" class="btn btn-outline btn-large">Sobre a casa</a>
+          <div class="hero-trust hero-anim" data-hero="7">
+            <img class="avatar" src="images/perfil-instagram.jpg" alt="" aria-hidden="true" width="44" height="44" />
+            <div class="trust-text">
+              <span class="trust-stars" aria-hidden="true">★★★★★</span>
+              <span class="trust-label"><strong>5,0</strong> no Google · 5 avaliações</span>
+            </div>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-profile-img" aria-label="Foto do perfil da LP Barbearia no Instagram">
-            <img src="images/perfil-instagram.jpg" alt="Foto do perfil da LP Barbearia Carapicuíba" loading="lazy">
-          </div>
+        <div class="hero-visual hero-anim" data-hero="4">
+          <figure class="hero-frame">
+            <img class="hero-photo" src="images/corte-cabelo-masculino.jpg" alt="Corte de cabelo masculino na LP Barbearia Carapicuíba" loading="eager" width="800" height="1200" />
+            <figcaption class="hero-badge">
+              <span class="hero-badge-num">R$</span>
+              <span class="hero-badge-label">corte &amp; barba sob consulta</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
+      <div class="hero-scroll" aria-hidden="true"><span class="hero-scroll-text">Role para explorar</span><span class="hero-scroll-line"></span></div>
     </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Corte</span><i>✦</i><span>Barba</span><i>✦</i><span>Bigode</span><i>✦</i><span>Corte Infantil</span><i>✦</i>
+        <span>Corte</span><i>✦</i><span>Barba</span><i>✦</i><span>Bigode</span><i>✦</i><span>Corte Infantil</span><i>✦</i>
+      </div>
+    </div>
 
     <!-- Sobre -->
-    <section class="section bg-alt" id="sobre">
+    <section class="section sobre" id="sobre">
       <div class="container">
-        <div class="section-header">
-          <span class="section-number">01</span>
-          <h2 class="section-title">Sobre a casa</h2>
-          <p class="section-intro">Um clássico de bairro, feito para quem gosta de capricho.</p>
-        </div>
-
+        <header class="section-head reveal">
+          <span class="section-index">01</span>
+          <h2 class="section-title">Um clássico de bairro, feito para quem gosta de <em>capricho.</em></h2>
+        </header>
         <div class="sobre-grid">
-          <div class="sobre-text">
-            <p>A LP Barbearia é uma barbearia de bairro em Carapicuíba, feita para quem gosta de capricho e atendimento próximo. Localizada na Avenida Dr. Eduardo Cunha de Abreu, 1455, em Vila Municipal, atendemos corte de cabelo masculino e infantil, barba e bigode por ordem de chegada — sem necessidade de hora marcada.</p>
+          <p class="sobre-lead reveal">A LP Barbearia é uma barbearia de bairro em Carapicuíba, feita para quem gosta de capricho e atendimento próximo.</p>
+          <div class="sobre-body reveal">
+            <p>Localizada na Avenida Dr. Eduardo Cunha de Abreu, 1455, em Vila Municipal, atendemos corte de cabelo masculino e infantil, barba e bigode por ordem de chegada — sem necessidade de hora marcada.</p>
             <p>O que os clientes mais valorizam é a atenção, o ambiente tranquilo e o resultado alinhado. Seja para um corte clássico, moderno ou para deixar a barba impecável, estamos aqui para receber você.</p>
           </div>
-          <div class="sobre-destaques">
-            <div class="destaque">
-              <span class="destaque-num">01</span>
-              <div class="destaque-texto">
-                <strong>Atendimento por ordem de chegada</strong>
-                <span>Sem hora marcada. Basta passar e ser bem recebido.</span>
-              </div>
-            </div>
-            <div class="destaque">
-              <span class="destaque-num">02</span>
-              <div class="destaque-texto">
-                <strong>Corte, barba e bigode</strong>
-                <span>Acabamento alinhado para todos os estilos.</span>
-              </div>
-            </div>
-            <div class="destaque">
-              <span class="destaque-num">03</span>
-              <div class="destaque-texto">
-                <strong>Ambiente de bairro</strong>
-                <span>Atendimento próximo, tranquilo e acolhedor.</span>
-              </div>
-            </div>
-          </div>
         </div>
+        <ol class="destaques">
+          <li class="destaque reveal"><span class="destaque-num">01</span><div><strong>Atendimento por ordem de chegada</strong><span>Sem hora marcada. Basta passar e ser bem recebido.</span></div></li>
+          <li class="destaque reveal"><span class="destaque-num">02</span><div><strong>Corte, barba e bigode</strong><span>Acabamento alinhado para todos os estilos.</span></div></li>
+          <li class="destaque reveal"><span class="destaque-num">03</span><div><strong>Ambiente de bairro</strong><span>Atendimento próximo, tranquilo e acolhedor.</span></div></li>
+        </ol>
       </div>
     </section>
 
-    <!-- Serviços -->
-    <section class="section" id="servicos">
+    <!-- Serviços (lista editorial) -->
+    <section class="section servicos" id="servicos">
       <div class="container">
-        <div class="section-header">
-          <span class="section-number">02</span>
-          <h2 class="section-title">O que a gente faz</h2>
-          <p class="section-intro">Valores sob consulta. Chame no WhatsApp para combinar.</p>
-        </div>
-
-        <div class="servicos-grid">
-          <article class="card-servico">
-            <span class="numero">01</span>
-            <h3>Cabelo</h3>
-            <p>Corte masculino e infantil, do clássico ao moderno, com acabamento alinhado.</p>
-            <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+um+corte+de+cabelo+na+LP+Barbearia+Carapicu%C3%BAba." class="link-agendar" target="_blank" rel="noopener">Agendar ↗</a>
-          </article>
-          <article class="card-servico">
-            <span class="numero">02</span>
-            <h3>Barba</h3>
-            <p>Modelagem e finalização para manter a barba alinhada e com estilo.</p>
-            <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+barba+na+LP+Barbearia+Carapicu%C3%BAba." class="link-agendar" target="_blank" rel="noopener">Agendar ↗</a>
-          </article>
-          <article class="card-servico">
-            <span class="numero">03</span>
-            <h3>Bigode</h3>
-            <p>Ajuste e desenho do bigode, com acabamento fino.</p>
-            <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+bigode+na+LP+Barbearia+Carapicu%C3%BAba." class="link-agendar" target="_blank" rel="noopener">Agendar ↗</a>
-          </article>
-          <article class="card-servico">
-            <span class="numero">04</span>
-            <h3>Corte Infantil</h3>
-            <p>Corte para crianças, com paciência e atendimento tranquilo.</p>
-            <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+corte+infantil+na+LP+Barbearia+Carapicu%C3%BAba." class="link-agendar" target="_blank" rel="noopener">Agendar ↗</a>
-          </article>
-        </div>
+        <header class="section-head reveal">
+          <span class="section-index">02</span>
+          <h2 class="section-title">O que a gente faz.</h2>
+          <p class="section-note">Valores sob consulta. Chame no WhatsApp para combinar.</p>
+        </header>
+        <ul class="servico-list">
+          <li class="servico reveal">
+            <span class="servico-num">01</span>
+            <h3 class="servico-title">Cabelo</h3>
+            <p class="servico-desc">Corte masculino e infantil, do clássico ao moderno, com acabamento alinhado.</p>
+            <a class="servico-link magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+um+corte+de+cabelo+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener" aria-label="Agendar cabelo">Agendar <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="servico reveal">
+            <span class="servico-num">02</span>
+            <h3 class="servico-title">Barba</h3>
+            <p class="servico-desc">Modelagem e finalização para manter a barba alinhada e com estilo.</p>
+            <a class="servico-link magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+barba+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener" aria-label="Agendar barba">Agendar <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="servico reveal">
+            <span class="servico-num">03</span>
+            <h3 class="servico-title">Bigode</h3>
+            <p class="servico-desc">Ajuste e desenho do bigode, com acabamento fino.</p>
+            <a class="servico-link magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+bigode+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener" aria-label="Agendar bigode">Agendar <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="servico reveal">
+            <span class="servico-num">04</span>
+            <h3 class="servico-title">Corte Infantil</h3>
+            <p class="servico-desc">Corte para crianças, com paciência e atendimento tranquilo.</p>
+            <a class="servico-link magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+agendar+corte+infantil+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener" aria-label="Agendar corte infantil">Agendar <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- Galeria -->
-    <section class="section bg-alt" id="galeria">
+    <section class="section galeria" id="galeria">
       <div class="container">
-        <div class="section-header">
-          <span class="section-number">03</span>
-          <h2 class="section-title">Galeria</h2>
-          <p class="section-intro">Cortes, barbas e o clima da casa.</p>
+        <header class="section-head reveal">
+          <span class="section-index">03</span>
+          <h2 class="section-title">Cortes, barbas e o clima da casa.</h2>
+        </header>
+        <div class="gallery">
+          <figure class="gallery-item gallery-item--tall reveal"><img src="images/barba-modelagem.jpg" alt="Modelagem de barba na LP Barbearia" loading="lazy" width="800" height="1200" /></figure>
+          <figure class="gallery-item reveal"><img src="images/corte-infantil.jpg" alt="Corte infantil na LP Barbearia Carapicuíba" loading="lazy" width="800" height="1200" /></figure>
+          <figure class="gallery-item reveal"><img src="images/ambiente-barbearia.jpg" alt="Ambiente da LP Barbearia em Vila Municipal" loading="lazy" width="800" height="1000" /></figure>
+          <figure class="gallery-item gallery-item--wide reveal"><img src="images/corte-cabelo-masculino.jpg" alt="Acabamento de corte na LP Barbearia" loading="lazy" width="800" height="1200" /></figure>
         </div>
-
-        <div class="galeria-grid" role="list" aria-label="Galeria de cortes e barbas">
-          <div class="galeria-item" role="listitem">
-            <img src="images/barba-modelagem.jpg" alt="Modelagem de barba na LP Barbearia" loading="lazy">
-          </div>
-          <div class="galeria-item" role="listitem">
-            <img src="images/corte-infantil.jpg" alt="Corte infantil na LP Barbearia Carapicuíba" loading="lazy">
-          </div>
-          <div class="galeria-item" role="listitem">
-            <img src="images/ambiente-barbearia.jpg" alt="Ambiente da LP Barbearia em Vila Municipal" loading="lazy">
-          </div>
-          <div class="galeria-item" role="listitem">
-            <img src="images/corte-cabelo-masculino.jpg" alt="Acabamento de corte na LP Barbearia" loading="lazy">
-          </div>
+        <div class="galeria-acao reveal">
+          <a class="btn btn--ghost magnetic" href="https://www.instagram.com/lpbarbeariacarapicuiba/" target="_blank" rel="noopener">Ver no Instagram ↗</a>
         </div>
-
-        <div class="galeria-acao">
-          <a href="https://www.instagram.com/lpbarbeariacarapicuiba/" class="btn btn-outline" target="_blank" rel="noopener">Ver no Instagram ↗</a>
-        </div>
-        <p class="galeria-nota">Fotos: Instagram @lpbarbeariacarapicuiba. Substitua pelas imagens reais do negócio antes de publicar.</p>
       </div>
     </section>
 
     <!-- Avaliações -->
-    <section class="section" id="avaliacoes">
+    <section class="section avaliacoes" id="avaliacoes">
       <div class="container">
-        <div class="section-header">
-          <span class="section-number">04</span>
-          <h2 class="section-title">O que nossos clientes dizem</h2>
-          <p class="section-intro">Avaliações pré-colocadas com base em pesquisas públicas da localidade.</p>
+        <header class="section-head reveal">
+          <span class="section-index">04</span>
+          <h2 class="section-title">O que nossos clientes dizem.</h2>
+        </header>
+        <div class="avaliacoes-resumo reveal">
+          <span class="nota-valor">5,0</span>
+          <span class="nota-estrelas" aria-hidden="true">★★★★★</span>
+          <span class="nota-total">· 5 avaliações no Google</span>
         </div>
-
-        <div class="avaliacoes-resumo">
-          <div class="nota-geral">
-            <span class="nota-valor">5,0</span>
-            <span class="nota-estrelas">★★★★★</span>
-            <span class="nota-total">· 5 avaliações no Google</span>
-          </div>
-          <p class="nota-nota">Atualize a média e o total com os dados atuais do Google Meu Negócio antes de publicar.</p>
-        </div>
-
-        <div class="filtros-avaliacao">
+        <div class="filtros reveal" role="group" aria-label="Filtrar avaliações por tema">
           <button class="filtro ativo" data-filtro="todas">Todas</button>
           <button class="filtro" data-filtro="atendimento">Atendimento</button>
           <button class="filtro" data-filtro="ambiente">Ambiente</button>
           <button class="filtro" data-filtro="cortes">Cortes</button>
         </div>
-
         <div class="avaliacoes-grid" id="lista-avaliacoes">
-          <article class="card-avaliacao" data-tema="atendimento">
-            <div class="avaliacao-cabeca">
-              <span class="autor">Ronaldo Tavares Lima</span>
-              <div class="estrelas">★★★★★</div>
-              <time datetime="2026-09-17">17/09/2026</time>
-            </div>
+          <article class="card-avaliacao visivel reveal" data-tema="atendimento">
+            <div class="avaliacao-cabeca"><span class="autor">Ronaldo Tavares Lima</span><div class="estrelas" aria-hidden="true">★★★★★</div><time datetime="2026-09-17">17/09/2026</time></div>
             <p class="comentario">"O Patrícia já tinha comentado e foi mesmo muito bom. Gostei."</p>
             <span class="origem">Google</span>
           </article>
-          <article class="card-avaliacao" data-tema="atendimento">
-            <div class="avaliacao-cabeca">
-              <span class="autor">Carolina Mendes</span>
-              <div class="estrelas">★★★★☆</div>
-              <time datetime="2026-07-15">15/07/2026</time>
-            </div>
+          <article class="card-avaliacao visivel reveal" data-tema="atendimento">
+            <div class="avaliacao-cabeca"><span class="autor">Carolina Mendes</span><div class="estrelas" aria-hidden="true">★★★★☆</div><time datetime="2026-07-15">15/07/2026</time></div>
             <p class="comentario">"Atendimento cordial, e tudo foi explicado com clareza."</p>
             <span class="origem">Google</span>
           </article>
-          <article class="card-avaliacao" data-tema="cortes">
-            <div class="avaliacao-cabeca">
-              <span class="autor">Reginaldo Rocha</span>
-              <div class="estrelas">★★★★★</div>
-              <time datetime="2019-04-13">13/04/2019</time>
-            </div>
+          <article class="card-avaliacao visivel reveal" data-tema="cortes">
+            <div class="avaliacao-cabeca"><span class="autor">Reginaldo Rocha</span><div class="estrelas" aria-hidden="true">★★★★★</div><time datetime="2019-04-13">13/04/2019</time></div>
             <p class="comentario">Avaliação pública da localidade.</p>
             <span class="origem">Google</span>
           </article>
-          <article class="card-avaliacao" data-tema="ambiente">
-            <div class="avaliacao-cabeca">
-              <span class="autor">Kelly Aparecida de Souza</span>
-              <div class="estrelas">★★★★★</div>
-              <time datetime="2018-08-11">11/08/2018</time>
-            </div>
+          <article class="card-avaliacao visivel reveal" data-tema="ambiente">
+            <div class="avaliacao-cabeca"><span class="autor">Kelly Aparecida de Souza</span><div class="estrelas" aria-hidden="true">★★★★★</div><time datetime="2018-08-11">11/08/2018</time></div>
             <p class="comentario">Avaliação pública da localidade.</p>
             <span class="origem">Google</span>
           </article>
-          <article class="card-avaliacao" data-tema="cortes">
-            <div class="avaliacao-cabeca">
-              <span class="autor">KINHO GAMER BR</span>
-              <div class="estrelas">★★★★★</div>
-              <time datetime="2017-12-19">19/12/2017</time>
-            </div>
+          <article class="card-avaliacao visivel reveal" data-tema="cortes">
+            <div class="avaliacao-cabeca"><span class="autor">KINHO GAMER BR</span><div class="estrelas" aria-hidden="true">★★★★★</div><time datetime="2017-12-19">19/12/2017</time></div>
             <p class="comentario">Avaliação pública da localidade.</p>
             <span class="origem">Google</span>
           </article>
-        </div>
-
-        <div class="avaliacao-link">
-          <a href="#" class="btn btn-outline" id="btn-ver-todas">Ver todas no Google ↗</a>
         </div>
       </div>
     </section>
 
     <!-- Onde estamos -->
-    <section class="section bg-alt" id="onde-estamos">
+    <section class="section onde" id="onde-estamos">
       <div class="container">
-        <div class="section-header">
-          <span class="section-number">05</span>
-          <h2 class="section-title">Onde a gente te espera</h2>
-          <p class="section-intro">Venha nos visitar em Vila Municipal, Carapicuíba.</p>
-        </div>
-
+        <header class="section-head reveal">
+          <span class="section-index">05</span>
+          <h2 class="section-title">Onde a gente te espera.</h2>
+        </header>
         <div class="onde-grid">
-          <div class="onde-info">
-            <div class="onde-contato">
+          <div class="onde-info reveal">
+            <div class="onde-bloco">
               <p class="onde-rolo">Endereço</p>
-              <address class="onde-endereco">
-                Avenida Dr. Eduardo Cunha de Abreu, 1455<br>
-                Vila Municipal — Carapicuíba - SP<br>
-                CEP: 06328-330
-              </address>
+              <address class="onde-endereco">Avenida Dr. Eduardo Cunha de Abreu, 1455<br />Vila Municipal — Carapicuíba - SP<br />CEP: 06328-330</address>
             </div>
-
-            <div class="onde-horarios">
+            <div class="onde-bloco">
               <p class="onde-rolo">Horários</p>
               <table class="tabela-horario">
                 <tr><td>Segunda a sexta</td><td>09:00 às 21:00</td></tr>
@@ -298,88 +250,76 @@
                 <tr><td>Domingo</td><td>09:00 às 18:00</td></tr>
               </table>
             </div>
-
-            <div class="onde-contatos">
+            <div class="onde-bloco">
               <p class="onde-rolo">Contato</p>
-              <div class="onde-linha">
-                <span class="onde-rotulo">WhatsApp / Telefone</span>
-                <a href="https://wa.me/5517996262730" class="onde-valor" target="_blank" rel="noopener">(17) 99626-2730</a>
-              </div>
-              <div class="onde-linha">
-                <span class="onde-rotulo">Instagram</span>
-                <a href="https://www.instagram.com/lpbarbeariacarapicuiba/" class="onde-valor" target="_blank" rel="noopener">@lpbarbeariacarapicuiba</a>
-              </div>
+              <div class="onde-linha"><span class="onde-rotulo">WhatsApp</span><a class="onde-valor" href="https://wa.me/5517996262730" target="_blank" rel="noopener">(17) 99626-2730</a></div>
+              <div class="onde-linha"><span class="onde-rotulo">Instagram</span><a class="onde-valor" href="https://www.instagram.com/lpbarbeariacarapicuiba/" target="_blank" rel="noopener">@lpbarbeariacarapicuiba</a></div>
             </div>
-
           </div>
-
-          <div class="onde-acoes">
-            <div class="mapa-wrapper" role="region" aria-label="Localização no Google Maps">
-              <iframe
-                src="https://www.google.com/maps?q=-23.6437,-46.6896&hl=pt-BR&z=17&output=embed"
-                width="100%"
-                height="300"
-                style="border:0;"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-              <p class="mapa-nota">Mapa ilustrativo — insira a chave oficial da API do Google Maps antes de publicar.</p>
+          <div class="onde-acoes reveal">
+            <div class="mapa-wrapper">
+              <iframe src="https://www.google.com/maps?q=-23.6437,-46.6896&hl=pt-BR&z=17&output=embed" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da LP Barbearia Carapicuíba"></iframe>
             </div>
-
             <div class="onde-botoes">
-              <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Dr.+Eduardo+Cunha+de+Abreu,+1455,+Vila+Municipal,+Carapicu%C3%ADba+-+SP" class="btn btn-primary btn-full" target="_blank" rel="noopener">🗺️ Traçar rota</a>
-              <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+confirmar+hor%C3%A1rio+e+servi%C3%A7os+na+LP+Barbearia+Carapicu%C3%BAba." class="btn btn-outline btn-full" target="_blank" rel="noopener">📞 Chamar no WhatsApp</a>
+              <a class="btn btn--primary btn--full magnetic" href="https://www.google.com/maps/search/?api=1&query=Avenida+Dr.+Eduardo+Cunha+de+Abreu,+1455,+Vila+Municipal,+Carapicu%C3%ADba+-+SP" target="_blank" rel="noopener">Traçar rota ↗</a>
+              <a class="btn btn--ghost btn--full magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+confirmar+hor%C3%A1rio+e+servi%C3%A7os+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener">Chamar no WhatsApp</a>
             </div>
-            <p class="onde-nota">Horários confirmados no Google Meu Negócio. Se precisar de um horário especial, confirme pelo WhatsApp.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA fixo inferior -->
-    <section class="section cta-baixo" id="cta-baixo">
-      <div class="container cta-baixo-inner">
-        <div class="cta-baixo-texto">
-          <h2 class="cta-baixo-titulo">Bora marcar seu horário?</h2>
-          <p class="cta-baixo-lead">Chame no WhatsApp, escolha o serviço e venha. Atendimento por ordem de chegada.</p>
-        </div>
-        <div class="cta-baixo-botoes">
-          <a href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+marcar+um+hor%C3%A1rio+na+LP+Barbearia+Carapicu%C3%BAba." class="btn btn-primary btn-large" target="_blank" rel="noopener">💬 Agendar no WhatsApp</a>
-          <div class="cta-baixo-telefone">(17) 99626-2730</div>
+    <!-- CTA final -->
+    <section class="section cta-final" id="contato">
+      <div class="container cta-inner reveal">
+        <h2 class="cta-title">Bora cuidar do seu <em>visual?</em></h2>
+        <p class="cta-sub">Chame no WhatsApp, escolha o serviço e venha. Atendimento por ordem de chegada.</p>
+        <div class="cta-actions">
+          <a class="btn btn--primary btn--lg magnetic" href="https://wa.me/5517996262730?text=Oi%2C+gostaria+de+marcar+um+hor%C3%A1rio+na+LP+Barbearia+Carapicu%C3%ADba." target="_blank" rel="noopener">
+            Agendar no WhatsApp
+            <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg magnetic" href="tel:+5517996262730">(17) 99626-2730</a>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <div class="logo" aria-hidden="true">
-          <span class="logo-mark">💈</span>
-          <span class="logo-texto">LP<span class="logo-accent">B</span>ARBEARIA</span>
-        </div>
-        <p class="footer-resumo">LP Barbearia Carapicuíba — corte, barba e bigode em Vila Municipal, Carapicuíba - SP.</p>
+        <span class="brand-name footer-logo">LP<span class="brand-dot">.</span>Barbearia</span>
+        <p class="footer-tag">Barbearia de bairro · Carapicuíba/SP<br />Corte, barba e bigode por ordem de chegada.</p>
       </div>
-      <nav class="footer-nav">
-        <a href="#sobre">Sobre</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#galeria">Galeria</a>
-        <a href="#avaliacoes">Avaliações</a>
-        <a href="#onde-estamos">Onde estamos</a>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <h3 class="footer-heading">Navegar</h3>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#onde-estamos">Onde estamos</a></li>
+        </ul>
       </nav>
-      <div class="footer-contato">
-        <p><strong>WhatsApp / Telefone:</strong> (17) 99626-2730</p>
-        <p><strong>Instagram:</strong> @lpbarbeariacarapicuiba</p>
-        <p><strong>CNPJ:</strong> 68.446.362/0001-44</p>
+      <div class="footer-social">
+        <h3 class="footer-heading">Onde estamos</h3>
+        <ul class="footer-contact">
+          <li>Av. Dr. Eduardo Cunha de Abreu, 1455 — Vila Municipal, Carapicuíba/SP</li>
+          <li>Seg–Sex 9h–21h · Sáb 9h–20h · Dom 9h–18h</li>
+          <li><a href="https://wa.me/5517996262730" target="_blank" rel="noopener">(17) 99626-2730</a></li>
+          <li><a href="https://www.instagram.com/lpbarbeariacarapicuiba/" target="_blank" rel="noopener">@lpbarbeariacarapicuiba</a></li>
+        </ul>
       </div>
-      <p class="footer-copy" id="footer-ano">© 2026 LP Barbearia Carapicuíba. Todos os direitos reservados.</p>
-      <p class="footer-creditos">Fotos: Instagram @lpbarbeariacarapicuiba e Google Meu Negócio. Direitos dos respectivos autores.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> LP Barbearia Carapicuíba · CNPJ 68.446.362/0001-44. Todos os direitos reservados.</p>
+      <p>Fotos: Instagram @lpbarbeariacarapicuiba. Direitos dos respectivos autores.</p>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
